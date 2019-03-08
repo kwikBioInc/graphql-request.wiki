@@ -13,3 +13,6 @@ https://graphql.explore-tech.org/Sql/sql-to-graphql/sql-to-graphql/
 
 And more information on the GraphQL licensing; affirming it is open-source.
 https://medium.com/@leeb/relicensing-the-graphql-specification-e7d07a52301b 
+
+Good recent discussion developing at reddit, regarding graphQL APIs:
+https://www.reddit.com/r/graphql/ 
