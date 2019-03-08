@@ -4,3 +4,6 @@ I am forking the graphql-request example from prisma ... thinking it may prompt 
 
 Also valuable resource here:
 https://github.com/chentsulin/awesome-graphql 
+
+And another good reference  (perhaps these should go elsewhere ??):
+https://graphql.explore-tech.org/Sql/sql-to-graphql/sql-to-graphql/ 
